@@ -18,3 +18,4 @@ Interests:
 - Computer Science
 - Backend Development
 - Data Science
+- DevOps, RegOps
